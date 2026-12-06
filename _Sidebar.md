@@ -1,0 +1,21 @@
+**[🏠 Home](Home)**
+
+**Get going**
+- [Quick start](Quick-Start)
+- [Reading the colours](Reading-the-Colours)
+
+**How-tos**
+- [Snapshots and compare](Snapshots-and-Compare)
+- [Build your own pipeline](Build-Your-Own-Pipeline)
+- [Track your maturity](Track-Your-Maturity)
+
+**Good to know**
+- [Interceptors](Interceptors)
+- [Use cases](Use-Cases)
+- [FAQ](FAQ)
+
+**Reference**
+- [User guide](https://github.com/lars688/Schrodinger-s-Cop/blob/main/docs/README.md)
+- [Gate runner](https://github.com/lars688/Schrodinger-s-Cop/blob/main/gate/README.md)
+- [Known limits](https://github.com/lars688/Schrodinger-s-Cop/blob/main/docs/known-limits.md)
+- [About this wiki](About-this-Wiki)
