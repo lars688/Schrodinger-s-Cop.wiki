@@ -21,7 +21,7 @@ Chrome keeps it up to date by itself.
 <summary>Or load a build from <code>main</code> in developer mode</summary>
 
 1. Download
-   [dist/schrodingers-cop-extension-1.0.0.zip](https://github.com/lars688/Schrodinger-s-Cop/raw/main/dist/schrodingers-cop-extension-1.0.0.zip)
+   [dist/schrodingers-cop-extension-1.1.0.zip](https://github.com/lars688/Schrodinger-s-Cop/raw/main/dist/schrodingers-cop-extension-1.1.0.zip)
    and unzip it somewhere you will keep it.
 2. Open `chrome://extensions` and switch on **Developer mode** (top right).
 3. Choose **Load unpacked** and pick the unzipped folder (the one with `manifest.json`
@@ -64,10 +64,14 @@ it, a red result might be about your network rather than the site.
 
 ## 4. Read the result and export your CBOM
 
-When you stop, the panel leads with one outcome and two numbers.
+When you stop, the panel leads with one outcome and two numbers. A third number,
+**Certificates with a block date**, shows only when a certificate was issued under a CA
+key that a browser plans to block from a set date.
 
-![The result of the first PQC recording: Failed, the weakest link is legacy.oldvendor.test over TLS 1.2, 6 red endpoints of 9, 2 of 3 pages with a bad CSP, and the Export CBOM and Export SBOM buttons](images/result-release-1.4.png)
+![The result of the first PQC recording: a dial with a red and a green part, Failed, the weakest link is legacy.oldvendor.test over TLS 1.2, 6 red endpoints of 9, 2 of 3 pages with a bad CSP, and the Export CBOM and Export SBOM buttons](images/result-release-1.4.png)
 
+- **The dial**: the endpoints by state, red first. The needle rests on the colour that
+  decides the outcome, and the count of each state stands under it.
 - **The outcome**: Failed, Needs investigation, Passed or Inconclusive.
 - **The weakest link**: the one endpoint to look at first, with the rule that made it red.
 - **Red endpoints** and **pages with a bad CSP**: each number is a button that opens the
